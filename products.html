@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products - Nice Foot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="logo">Nice Foot</div>
+    <div class="hamburger" id="hamburger">☰</div>
+    <nav id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="order.html">Order</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <section class="products-section">
+    <h2>Our Products</h2>
+    <div class="products-grid">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="images/shoe1.jpeg" alt="Sneakers">
+        <h3>Classic Sneakers</h3>
+        <p>₦45</p>
+        <button class="btn" onclick="addToCart('Classic Sneakers', 45)">Add to Cart</button>
+        <a href="https://wa.me/2348028684035?text=Hello%2C%20I%27m%20interested%20in%20the%20Classic%20Sneakers%20priced%20at%20%2445."
+          target="_blank" class="btn whatsapp-btn">Order via WhatsApp</a>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="images/shoe2.jpeg" alt="Leather Shoes">
+        <h3>Leather Shoes</h3>
+        <p>₦60</p>
+        <button class="btn" onclick="addToCart('Leather Shoes', 60)">Add to Cart</button>
+        <a href="https://wa.me/2348028684035?text=Hello%2C%20I%27m%20interested%20in%20the%20Leather%20Shoes%20priced%20at%20%2460."
+          target="_blank" class="btn whatsapp-btn">Order via WhatsApp</a>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="images/slippers1.jpeg" alt="Designer Slippers">
+        <h3>Designer Slippers</h3>
+        <p>₦30</p>
+        <button class="btn" onclick="addToCart('Designer Slippers', 30)">Add to Cart</button>
+        <a href="https://wa.me/2348028684035?text=Hello%2C%20I%27m%20interested%20in%20the%20Designer%20Slippers%20priced%20at%20%2430."
+          target="_blank" class="btn whatsapp-btn">Order via WhatsApp</a>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <img src="images/halfshoe1.jpeg" alt="Half Shoes">
+        <h3>Half Shoes</h3>
+        <p>₦40</p>
+        <button class="btn" onclick="addToCart('Half Shoes', 40)">Add to Cart</button>
+        <a href="https://wa.me/2348028684035?text=Hello%2C%20I%27m%20interested%20in%20the%20Half%20Shoes%20priced%20at%20%2440."
+          target="_blank" class="btn whatsapp-btn">Order via WhatsApp</a>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card">
+        <img src="images/Pam1.jpeg" alt="Pam Sandals">
+        <h3>Pam Sandals</h3>
+        <p>₦25</p>
+        <button class="btn" onclick="addToCart('Pam Sandals', 25)">Add to Cart</button>
+        <a href="https://wa.me/2348028684035?text=Hello%2C%20I%27m%20interested%20in%20the%20Pam%20Sandals%20priced%20at%20%2425."
+          target="_blank" class="btn whatsapp-btn">Order via WhatsApp</a>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card">
+        <img src="images/shoe3.jpeg" alt="Modern Heels">
+        <h3>Modern Heels</h3>
+        <p>₦55</p>
+        <button class="btn" onclick="addToCart('Modern Heels', 55)">Add to Cart</button>
+        <a href="https://wa.me/2348028684035?text=Hello%2C%20I%27m%20interested%20in%20the%20Modern%20Heels%20priced%20at%20%2455."
+          target="_blank" class="btn whatsapp-btn">Order via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Nice Foot. All rights reserved.
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const hamburger = document.getElementById("hamburger");
+        const navLinks = document.getElementById("nav-links");
+
+        if (hamburger && navLinks) {
+          hamburger.addEventListener("click", () => {
+            navLinks.classList.toggle("show");
+            hamburger.classList.toggle("open");
+          });
+
+          // Close menu when a link is clicked
+          navLinks.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => {
+              navLinks.classList.remove("show");
+              hamburger.classList.remove("open");
+            });
+          });
+        }
+      });
+  </script>
+  <script src="script.js"></script>
+</body>
+
+</html>

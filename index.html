@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nice Foot | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="logo">Nice Foot</div>
+    <div class="hamburger" id="hamburger">☰</div>
+    <nav id="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="order.html">Order</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Step into comfort, stride with style.</h1>
+      <p>Discover your perfect pair today!</p>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="about-text">
+      <h2>Crafting Elegance, One Step</h2>
+      <p class="subtexts">
+        Discover beautifully handcrafted shoes tailored to your style and comfort.
+        At Nice Foot, every pair tells a story of passion and precision.
+        Step into quality and elegance today!
+      </p>
+      <div class="hero-buttons">
+        <a href="products.html" class="btn">Shop Products</a>
+        <a href="order.html" class="btn">Custom Order</a>
+      </div>
+    </div>
+    <div class="about-img">
+      <img src="images/shoe1.jpeg" alt="Handmade Shoe">
+    </div>
+  </section>
+
+  <section class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="images/shoe2.jpeg" alt="Shoes">
+      <img src="images/shoe3.jpeg" alt="Shoes">
+      <img src="images/shoe1.jpeg" alt="Shoes">
+      <img src="images/slippers1.jpeg" alt="Shoes">
+      <img src="images/halfshoe1.jpeg" alt="Shoes">
+      <img src="images/halfshoe2.jpeg" alt="Shoes">
+      <img src="images/halfshoe3.jpeg" alt="Shoes">
+      <img src="images/Pam1.jpeg" alt="Shoes">
+      <img src="images/Pam2.jpeg" alt="Shoes">
+      <img src="images/Pam3.jpeg" alt="Shoes">
+      <img src="images/Pam4.jpeg" alt="Shoes">
+      <img src="images/shoe4.jpeg" alt="Shoes">
+      <img src="images/shoe5.jpeg" alt="Shoes">
+      <img src="images/Pam5.jpeg" alt="Shoes">
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Nice Foot. All rights reserved.
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+      hamburger.classList.toggle('open');
+    });
+
+    document.querySelectorAll('#nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('show');
+        hamburger.classList.remove('open');
+      });
+    });
+  </script>
+</body>
+
+</html>
